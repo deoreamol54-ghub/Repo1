@@ -1,42 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		    <meta charset="UTF-8">
-		        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-			    <title>To-Do Page</title>
-	</head>
-	<body>
-		    <h1>To-Do Item</h1>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Page</title>
+</head>
+<body>
+    <h1>To-Do Item</h1>
 
-		        <form id="todoForm">
-				        <div>
-						            <label for="itemName">Item Name:</label>
-							                <input
-											                type="text"
-													                id="itemName"
-															                name="itemName"
-																	                placeholder="Enter item name"
-																			                required
-																			            >
-																				            </div>
+<form id="todoForm">
 
-									        <br>
+    <div>
+        <label for="itemId">Item ID:</label>
+        <input
+            type="number"
+            id="itemId"
+            name="itemId"
+            required
+        />
+    </div>
 
-										        <div>
-												            <label for="itemDescription">Item Description:</label>
-													                <textarea
-																	                id="itemDescription"
-																			                name="itemDescription"
-																					                rows="4"
-																							                cols="50"
-																									                placeholder="Enter item description"
-																											                required
-																											            ></textarea>
-															        </div>
+    <br>
 
-																        <br>
+<!--
+    <div>
+        <label for="itemUuid">Item UUID:</label>
+        <input
+            type="text"
+            id="itemUuid"
+            name="itemUuid"
+            placeholder="e.g. 550e8400-e29b-41d4-a716-446655440000"
+            required
+        />
+    </div>
 
-																	        <button type="submit">Add Item</button>
-																		    </form>
-	</body>
+    <br>
+
+    <div>
+        <label for="itemHash">Item Hash:</label>
+        <input
+            type="text"
+            id="itemHash"
+            name="itemHash"
+            placeholder="Enter item hash"
+            required
+        />
+    </div>
+
+    <br>
+-->
+
+    <div>
+        <label for="itemName">Item Name:</label>
+        <input
+            type="text"
+            id="itemName"
+            name="itemName"
+            required
+        />
+    </div>
+
+    <br>
+
+    <div>
+        <label for="itemDescription">Item Description:</label>
+        <textarea
+            id="itemDescription"
+            name="itemDescription"
+            rows="4"
+            required
+        ></textarea>
+    </div>
+
+    <br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
 </html>
